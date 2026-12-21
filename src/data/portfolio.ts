@@ -753,6 +753,7 @@ export const portfolioData = {
       'Technical Research & Documentation',
       'General Collaboration',
     ],
-    backendConfigured: false,
+    backendConfigured: true,
+    formEndpoint: 'https://formsubmit.co/ajax/sibaprasadpanigrahy00@gmail.com',
   },
 };
